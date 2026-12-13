@@ -1,2 +1,0 @@
-Pasta de dados das Financas do Casal no Umbrel (db/ = base de dados, keys/ = sessoes, app/ = o codigo).
-Tem de existir no repositorio para o Umbrel a criar com o dono certo.
