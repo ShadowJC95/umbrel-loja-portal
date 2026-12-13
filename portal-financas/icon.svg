@@ -1,20 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Mesmo desenho dos icones da app (deploy/gerar-icones.ps1): duas moedas, a da frente com o euro. -->
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="g" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#14b8a6"/>
       <stop offset="1" stop-color="#0f766e"/>
     </linearGradient>
   </defs>
   <rect width="256" height="256" rx="56" fill="url(#g)"/>
-  <!-- duas moedas sobrepostas: as financas de duas pessoas -->
-  <g fill="none" stroke="#ffffff" stroke-width="14">
-    <circle cx="102" cy="128" r="50"/>
-    <circle cx="154" cy="128" r="50"/>
-  </g>
-  <!-- simbolo do euro na moeda da frente -->
-  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round">
-    <path d="M172 106 A26 26 0 1 0 172 150"/>
-    <path d="M130 120 H162"/>
-    <path d="M130 136 H162"/>
+  <!-- moeda de tras: so o contorno -->
+  <circle cx="100" cy="109" r="52" fill="none" stroke="#ffffff" stroke-width="14"/>
+  <!-- moeda da frente: anel da cor do fundo (separa-a da de tras) e disco branco -->
+  <circle cx="152" cy="133" r="65" fill="url(#g)"/>
+  <circle cx="152" cy="133" r="56" fill="#ffffff"/>
+  <!-- euro -->
+  <g fill="none" stroke="#0f766e" stroke-width="11" stroke-linecap="round">
+    <path d="M174 116 A24 24 0 1 0 174 150"/>
+    <path d="M123 126 H161"/>
+    <path d="M123 140 H161"/>
   </g>
 </svg>

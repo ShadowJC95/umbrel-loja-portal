@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Finanças do Casal
-version: "0.1.0"
+version: "0.1.1"
 tagline: Despesas pessoais e partilhadas do casal
 icon: https://raw.githubusercontent.com/ShadowJC95/umbrel-loja-portal/main/portal-financas/icon.svg
 description: >-
@@ -15,7 +15,7 @@ description: >-
 
   Os dados ficam na pasta da app no Umbrel (base de dados SQLite). Tem contas próprias: o login do Umbrel
   não aparece à frente.
-releaseNotes: Primeira versão.
+releaseNotes: Novo ícone (o mesmo da app instalada no telemóvel).
 developer: Pessoal
 website: ""
 dependencies: []
