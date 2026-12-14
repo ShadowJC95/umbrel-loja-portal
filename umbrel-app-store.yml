@@ -1,2 +1,2 @@
 id: "portal" # prefixo de todas as apps desta loja (so letras minusculas e "-"); nao mudar: faz parte do id da app
-name: "Cardosoft" # aparece no Umbrel como "Cardosoft App Store"
+name: "Cardosoft (antiga)" # aparece no Umbrel como "Cardosoft (antiga) App Store"; a loja nova e a "cardosoft" (umbrel-loja-cardosoft)
